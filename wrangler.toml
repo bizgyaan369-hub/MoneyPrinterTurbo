@@ -1,0 +1,8 @@
+name = "ai-sales-agent"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# KV banane ke baad id yahan daalo (README mein steps hain)
+[[kv_namespaces]]
+binding = "STATE"
+id = "PASTE_KV_ID_HERE"
